@@ -5,7 +5,7 @@
 
 import { create } from 'zustand';
 import type { StarLog } from '../types';
-import { api } from '../api';
+import { api } from '../api/index';
 
 interface StarsState {
   totalStars: number;

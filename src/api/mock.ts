@@ -154,6 +154,16 @@ export function getStarStats(): ApiResponse<StarStats> {
 }
 
 /**
+ * 获取当前用户（Mock 实现，返回空用户）
+ */
+export function getCurrentUser(): ApiResponse<{ user: null }> {
+  return {
+    data: { user: null },
+    success: true,
+  };
+}
+
+/**
  * 清除所有数据（用于测试重置）
  */
 export function clearAllData(): void {

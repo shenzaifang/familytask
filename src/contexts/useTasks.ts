@@ -5,7 +5,7 @@
 
 import { create } from 'zustand';
 import type { Task, CreateTaskRequest } from '../types';
-import { api } from '../api';
+import { api } from '../api/index';
 import { useStars } from './useStars';
 
 interface TasksState {
@@ -64,13 +64,7 @@ export const useTasks = create<TasksState>((set) => ({
           isLoading: false,
         }));
         // 完成任务后自动刷新星星统计
-        const statsResponse = api.getStarStats();
-        if (statsResponse.success) {
-          useStars.setState({
-            totalStars: statsResponse.data.totalStars,
-            logs: statsResponse.data.logs,
-          });
-        }
+        await useStars.getState().refreshStats();
         return response.data.task;
       }
       set({ isLoading: false, error: response.error || 'Failed to complete task' });
