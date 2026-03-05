@@ -8,7 +8,8 @@
       "Bash(npm test -- --run)",
       "Bash(gh pr list 2>/dev/null || echo \"No PRs or gh not available\")",
       "Bash(npm install @supabase/supabase-js 2>&1)",
-      "Bash(npm run test 2>&1)"
+      "Bash(npm run test 2>&1)",
+      "Bash(supabase db push)"
     ]
   }
 }
