@@ -1,0 +1,63 @@
+.add-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: #2a2a2a;
+  border-radius: 0.75rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.form-group input {
+  padding: 0.75rem;
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 0.375rem;
+  color: white;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.form-group input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-task-form button[type="submit"] {
+  padding: 0.75rem 1.5rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.add-task-form button[type="submit"]:hover:not(:disabled) {
+  background-color: #43a047;
+}
+
+.add-task-form button[type="submit"]:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.add-task-form button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

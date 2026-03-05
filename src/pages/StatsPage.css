@@ -1,0 +1,16 @@
+@import './TasksPage.css';
+
+.star-summary-section {
+  width: 100%;
+}
+
+.star-logs-section h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 480px) {
+  .star-count {
+    font-size: 3rem;
+  }
+}

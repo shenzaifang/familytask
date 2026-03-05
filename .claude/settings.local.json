@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install react react-dom react-router-dom zustand)",
+      "Bash(npm install -D vitest @testing-library/react @testing-library/jest-dom @testing-library/user-event jsdom)",
+      "Bash(npm run build)",
+      "Bash(npm install -D @types/jsx-runtime)",
+      "Bash(npm test -- --run)",
+      "Bash(gh pr list 2>/dev/null || echo \"No PRs or gh not available\")"
+    ]
+  }
+}
